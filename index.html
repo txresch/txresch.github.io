@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Car Manufacturing Tycoon – Jetzt testen</title>
+<meta name="description" content="Werde Tester von Car Manufacturing Tycoon: in zwei Schritten dem geschlossenen Test bei Google Play beitreten und das Spiel kostenlos spielen.">
+<meta name="theme-color" content="#1b2433">
+<meta property="og:title" content="Car Manufacturing Tycoon – Jetzt testen">
+<meta property="og:description" content="Gründe 1886 deine Autofirma und erobere die Autowelt. Tritt dem Test bei und spiel kostenlos.">
+<meta property="og:image" content="img/feature-de.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #1b2433; --bg2: #232e40; --card: #2a3649; --line: #3a4860;
+    --text: #eef2f7; --muted: #a9b4c4; --amber: #f2a93b; --amber-d: #d98f22; --ok: #5cc98a;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: radial-gradient(1200px 600px at 20% -10%, #33425c 0%, var(--bg) 60%) fixed, var(--bg);
+    color: var(--text); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 18px 18px calc(40px + env(safe-area-inset-bottom)); }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 52px; height: 52px; border-radius: 12px; }
+  .brand b { display: block; font-size: 13px; letter-spacing: .06em; color: var(--muted); text-transform: uppercase; }
+  .brand span { display: block; font-size: 22px; font-weight: 800; color: var(--amber); letter-spacing: .03em; line-height: 1.1; }
+  .lang { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; flex: none; }
+  .lang button { background: none; border: 0; color: var(--muted); font: inherit; font-size: 13px; font-weight: 700; padding: 6px 11px; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--amber); color: #1b2433; }
+
+  h1 { font-size: 28px; line-height: 1.2; margin: 26px 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 18px; }
+  .hero { margin-top: 28px; width: 100%; height: auto; border-radius: 14px; display: block; border: 1px solid var(--line); }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .badges li { font-size: 13px; background: var(--bg2); border: 1px solid var(--line); padding: 4px 10px; border-radius: 999px; color: var(--muted); }
+
+  .notice { display: none; margin: 18px 0 0; padding: 14px; border-radius: 12px; background: #4a3413; border: 1px solid var(--amber-d); }
+  .notice.show { display: block; }
+  .notice p { margin: 0 0 10px; }
+  .notice .btn { margin-top: 4px; }
+
+  h2 { font-size: 20px; margin: 32px 0 12px; }
+  .steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+  .step { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 16px 16px 62px; margin-bottom: 12px; }
+  .step::before {
+    counter-increment: s; content: counter(s); position: absolute; left: 16px; top: 16px;
+    width: 32px; height: 32px; border-radius: 50%; background: var(--amber); color: #1b2433;
+    font-weight: 800; display: grid; place-items: center;
+  }
+  .step.done::before { content: "✓"; background: var(--ok); }
+  .step h3 { margin: 4px 0 4px; font-size: 17px; }
+  .step p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .btn {
+    display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 16px;
+    background: var(--amber); color: #1b2433; padding: 13px 16px; border-radius: 10px; border: 0; width: 100%; cursor: pointer;
+  }
+  .btn:active { background: var(--amber-d); }
+  .btn.ghost { background: transparent; color: var(--amber); border: 2px solid var(--amber); }
+  .small { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+
+  .shots { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; margin: 0 -18px; padding-left: 18px; padding-right: 18px; }
+  .shots img { width: 86%; flex: none; border-radius: 10px; scroll-snap-align: center; border: 1px solid var(--line); height: auto; }
+
+  .faq details { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+  footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+  footer a { color: var(--muted); }
+
+  html[lang="en"] .de, html[lang="de"] .en { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand">
+      <img src="img/icon-192.png" alt="">
+      <div><b>Car Manufacturing</b><span>TYCOON</span></div>
+    </div>
+    <div class="lang" role="group" aria-label="Sprache / Language">
+      <button type="button" data-lang="de" aria-pressed="true">DE</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <h1>
+    <span class="de">Werde Tester und spiel als Erste:r!</span>
+    <span class="en">Become a tester and play it first!</span>
+  </h1>
+  <p class="lead">
+    <span class="de">Gründe 1886 deine Autofirma, baue Motoren bis 800 PS und mach aus einer Motorkutsche einen Weltkonzern. Das Spiel ist im geschlossenen Test bei Google Play. In zwei Schritten bist du dabei, kostenlos.</span>
+    <span class="en">Found your car company in 1886, build engines with up to 800 hp and turn a motor carriage into a global empire. The game is in a closed test on Google Play. Join in two steps, for free.</span>
+  </p>
+
+  <!-- Shown only inside in-app browsers (TikTok, Instagram, ...), where Google sign-in often fails -->
+  <div class="notice" id="inapp">
+    <p class="de"><b>Wichtig:</b> Du bist im TikTok-Browser. Dort klappt die Google-Anmeldung oft nicht. Öffne die Seite bitte in Chrome: oben rechts auf <b>⋯</b> tippen und <b>„Im Browser öffnen“</b> wählen, oder hier tippen:</p>
+    <p class="en"><b>Important:</b> You are in TikTok's browser, where Google sign-in often fails. Please open this page in Chrome: tap <b>⋯</b> at the top right and choose <b>“Open in browser”</b>, or tap here:</p>
+    <a class="btn" id="openChrome" href="#">
+      <span class="de">In Chrome öffnen</span><span class="en">Open in Chrome</span>
+    </a>
+  </div>
+
+  <h2><span class="de">So wirst du Tester</span><span class="en">How to join</span></h2>
+  <ol class="steps">
+    <li class="step" id="step1">
+      <h3><span class="de">Google-Gruppe beitreten</span><span class="en">Join the Google Group</span></h3>
+      <p>
+        <span class="de">Tippe auf den Knopf und dann auf <b>„Gruppe beitreten“</b>. Nimm dasselbe Google-Konto, mit dem du den Play Store nutzt.</span>
+        <span class="en">Tap the button, then tap <b>“Join group”</b>. Use the same Google account you use for the Play Store.</span>
+      </p>
+      <a class="btn" id="groupLink" href="#" target="_blank" rel="noopener">
+        <span class="de">1. Gruppe beitreten</span><span class="en">1. Join group</span>
+      </a>
+    </li>
+    <li class="step" id="step2">
+      <h3><span class="de">Test beitreten und installieren</span><span class="en">Join the test and install</span></h3>
+      <p>
+        <span class="de">Tippe auf <b>„Tester werden“</b> und danach auf den Link zum Play Store, um das Spiel zu installieren. Es kann ein paar Minuten dauern, bis es dort auftaucht.</span>
+        <span class="en">Tap <b>“Become a tester”</b>, then follow the link to the Play Store to install the game. It may take a few minutes to show up there.</span>
+      </p>
+      <a class="btn" id="optinLink" href="#" target="_blank" rel="noopener">
+        <span class="de">2. Test beitreten</span><span class="en">2. Join the test</span>
+      </a>
+      <a class="btn ghost" id="storeLink" href="#" target="_blank" rel="noopener" style="margin-top:10px">
+        <span class="de">Im Play Store öffnen</span><span class="en">Open in Play Store</span>
+      </a>
+      <p class="small">
+        <span class="de">Bitte bleib mindestens 14 Tage im Test und spiel ab und zu. Das hilft dem Spiel enorm, offiziell in den Play Store zu kommen. Danke! 🙏</span>
+        <span class="en">Please stay in the test for at least 14 days and play now and then. That really helps the game get its official Play Store release. Thank you! 🙏</span>
+      </p>
+    </li>
+  </ol>
+
+  <img class="hero de" src="img/feature-de.jpg" alt="Car Manufacturing Tycoon: Baue dein Auto-Imperium" width="1024" height="500">
+  <img class="hero en" src="img/feature-en.jpg" alt="Car Manufacturing Tycoon: Build your car empire" width="1024" height="500">
+
+  <ul class="badges">
+    <li class="de">Android</li><li class="en">Android</li>
+    <li class="de">Keine Werbung</li><li class="en">No ads</li>
+    <li class="de">Keine In-App-Käufe</li><li class="en">No in-app purchases</li>
+    <li class="de">Offline spielbar</li><li class="en">Plays offline</li>
+  </ul>
+
+
+  <h2><span class="de">Einblicke ins Spiel</span><span class="en">A look inside</span></h2>
+  <div class="shots de">
+    <img src="img/de-01_zentrale.jpg" alt="Firmenzentrale" loading="lazy" width="1280" height="720">
+    <img src="img/de-03_motor.jpg" alt="Motor bauen" loading="lazy" width="1280" height="720">
+    <img src="img/de-02_karosserien.jpg" alt="Karosserien" loading="lazy" width="1280" height="720">
+    <img src="img/de-05_welthandel.jpg" alt="Welthandel" loading="lazy" width="1280" height="720">
+    <img src="img/de-07_skandal.jpg" alt="Abgasskandal" loading="lazy" width="1280" height="720">
+    <img src="img/de-08_konkurrenz.jpg" alt="Konkurrenz" loading="lazy" width="1280" height="720">
+  </div>
+  <div class="shots en">
+    <img src="img/en-01_zentrale.jpg" alt="Headquarters" loading="lazy" width="1280" height="720">
+    <img src="img/en-03_motor.jpg" alt="Engine builder" loading="lazy" width="1280" height="720">
+    <img src="img/en-02_karosserien.jpg" alt="Car bodies" loading="lazy" width="1280" height="720">
+    <img src="img/en-05_welthandel.jpg" alt="World trade" loading="lazy" width="1280" height="720">
+    <img src="img/en-07_skandal.jpg" alt="Emissions scandal" loading="lazy" width="1280" height="720">
+    <img src="img/en-08_konkurrenz.jpg" alt="Competition" loading="lazy" width="1280" height="720">
+  </div>
+
+  <h2><span class="de">Fragen</span><span class="en">FAQ</span></h2>
+  <div class="faq">
+    <details>
+      <summary><span class="de">Kostet das etwas?</span><span class="en">Does it cost anything?</span></summary>
+      <p><span class="de">Nein. Das Spiel ist kostenlos, ohne Werbung und ohne In-App-Käufe.</span><span class="en">No. The game is free, with no ads and no in-app purchases.</span></p>
+    </details>
+    <details>
+      <summary><span class="de">Gibt es das Spiel auch fürs iPhone?</span><span class="en">Is there an iPhone version?</span></summary>
+      <p><span class="de">Noch nicht. Der Test läuft gerade nur auf Android, die iPhone-Version kommt später.</span><span class="en">Not yet. The test is Android only for now; the iPhone version comes later.</span></p>
+    </details>
+    <details>
+      <summary><span class="de">Der Play Store sagt „App nicht verfügbar“.</span><span class="en">The Play Store says “app not available”.</span></summary>
+      <p><span class="de">Prüf, ob du in Schritt 1 und 2 mit demselben Google-Konto angemeldet warst wie im Play Store. Danach ein paar Minuten warten und den Play-Store-Link noch mal öffnen.</span><span class="en">Make sure you used the same Google account in steps 1 and 2 as in the Play Store. Then wait a few minutes and open the Play Store link again.</span></p>
+    </details>
+    <details>
+      <summary><span class="de">Wie gebe ich Feedback?</span><span class="en">How do I send feedback?</span></summary>
+      <p><span class="de">Direkt im Play Store: Auf der Seite des Spiels kannst du als Tester privates Feedback schreiben. Oder kommentier einfach unter unseren TikToks.</span><span class="en">Right in the Play Store: on the game's page, testers can send private feedback. Or just comment on our TikToks.</span></p>
+    </details>
+    <details>
+      <summary><span class="de">Wie verlasse ich den Test?</span><span class="en">How do I leave the test?</span></summary>
+      <p><span class="de">Öffne den Link aus Schritt 2 erneut und tippe auf „Test verlassen“.</span><span class="en">Open the link from step 2 again and tap “Leave the program”.</span></p>
+    </details>
+  </div>
+
+  <footer>
+    <p>© 2026 Car Manufacturing Tycoon ·
+      <span class="de">Diese Seite nutzt keine Cookies und kein Tracking.</span>
+      <span class="en">This page uses no cookies and no tracking.</span>
+    </p>
+    <p class="small">Google Play und das Google-Play-Logo sind Marken von Google LLC. · Google Play is a trademark of Google LLC.</p>
+  </footer>
+</div>
+
+<script>
+  // ===== HIER EINTRAGEN / FILL IN =====
+  // Adresse der Google-Gruppe, z. B. "car-tycoon-tester@googlegroups.com"
+  var GROUP_EMAIL = "GRUPPENNAME@googlegroups.com";
+  // Paketname der App (steht in der Play Console)
+  var PACKAGE = "de.toreschwarz.carmanufacturingtycoon";
+  // Opt-in-Link aus der Play Console (geschlossener Test > Tester). Leer lassen = Standardlink.
+  var OPTIN_URL = "";
+  // ====================================
+
+  var groupName = GROUP_EMAIL.split("@")[0];
+  document.getElementById("groupLink").href = "https://groups.google.com/g/" + encodeURIComponent(groupName);
+  document.getElementById("optinLink").href = OPTIN_URL || ("https://play.google.com/apps/testing/" + PACKAGE);
+  document.getElementById("storeLink").href = "https://play.google.com/store/apps/details?id=" + PACKAGE;
+
+  // Mark a step as done once its button was tapped (remembered on this device only)
+  ["step1", "step2"].forEach(function (id) {
+    var step = document.getElementById(id);
+    try { if (localStorage.getItem(id)) step.classList.add("done"); } catch (e) {}
+    step.querySelector(".btn").addEventListener("click", function () {
+      step.classList.add("done");
+      try { localStorage.setItem(id, "1"); } catch (e) {}
+    });
+  });
+
+  // Language: ?lang=en / ?lang=de, else device language
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = l === "en" ? "Car Manufacturing Tycoon – Test it now" : "Car Manufacturing Tycoon – Jetzt testen";
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === l));
+    });
+  }
+  var q = new URLSearchParams(location.search).get("lang");
+  var nav = (navigator.language || "de").toLowerCase();
+  setLang(q === "en" || q === "de" ? q : (nav.indexOf("de") === 0 ? "de" : "en"));
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.dataset.lang); });
+  });
+
+  // In-app browser hint (TikTok, Instagram, Facebook)
+  var ua = navigator.userAgent || "";
+  if (/musical_ly|Bytedance|TikTok|Instagram|FBAN|FBAV/i.test(ua) || new URLSearchParams(location.search).has("inapp")) {
+    document.getElementById("inapp").classList.add("show");
+    var target = location.href.replace(/^https?:\/\//, "").replace(/[?&]inapp\b[^&]*/, "");
+    var open = document.getElementById("openChrome");
+    if (/Android/i.test(ua)) {
+      open.href = "intent://" + target + "#Intent;scheme=https;package=com.android.chrome;end";
+    } else {
+      open.style.display = "none";
+    }
+  }
+</script>
+</body>
+</html>
